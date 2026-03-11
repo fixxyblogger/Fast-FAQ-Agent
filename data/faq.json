@@ -1,0 +1,14 @@
+[
+    {
+        "question": "What is your shop opening time?",
+        "answer": "Our shop opens at 9 AM everyday."
+    },
+    {
+        "question": "Where is the shop located?",
+        "answer": "We are located in Bangkok."
+    },
+    {
+        "question": "Do you accept credit cards?",
+        "answer": "Yes we accept Visa and Mastercard."
+    }
+]
